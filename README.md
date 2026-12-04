@@ -1,7 +1,18 @@
-# ORBITT
-### Offline Smartphone Anti-Theft and Recovery System
 
-**Security that revolves around you.**
+<div align="center">
+  <table>
+    <tr>
+      <td width="300" align="center" valign="middle">
+        <img src="assets/orbitt-logo.jpeg" width="150" alt="ORBITT Logo"/>
+      </td>
+      <td align="left" valign="middle">
+        <h1>ORBITT</h1>
+        <p><strong>Offline Smartphone Anti-Theft and Recovery System</strong></p>
+        <p><em>Security that revolves around you.</em></p>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ORBITT is an Android-based smartphone security project designed to help users respond to potential phone theft through SMS-based commands. It focuses on offline command communication, remote device actions, location retrieval, and emergency support.
 
