@@ -28,11 +28,9 @@ The architecture illustrates the SMS command flow, PIN verification, command pro
 
 ![ORBITT System Architecture](assets/architecture/system-architecture.png)
 
-## Application Screenshots
+## Application Interface
 
 The following screenshots show the application's interface and key screens.
-
-## APPLICATION INTERFACE
 
 
 <h2 align="center">✦ THE ORBITT EXPERIENCE ✦</h2>
@@ -112,7 +110,6 @@ The application interface documents the following command formats:
 - **Project:** ORBITT
 - **Version:** 1.0.0
 - **Developed by:** Team CREOVATE
-- **Department:** Computer Science and Engineering
 - **Institution:** Royal College of Engineering and Technology (RCET), Akkikavu, Kerala
 - **Repository:**  [@afyyyie](https://github.com/afyyyie)
 ---
