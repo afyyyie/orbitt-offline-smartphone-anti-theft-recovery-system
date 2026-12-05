@@ -1,18 +1,19 @@
 
 <div align="center">
-  <table>
+  <table width="100%">
     <tr>
-      <td width="300" align="center" valign="middle">
-        <img src="assets/orbitt-logo.jpeg" width="150" alt="ORBITT Logo"/>
-      </td>
-      <td align="left" valign="middle">
-        <h1>ORBITT</h1>
-        <p><strong>Offline Smartphone Anti-Theft and Recovery System</strong></p>
-        <p><em>Security that revolves around you.</em></p>
+      <td align="center" bgcolor="#050505">
+        <img src="assets/orbitt-logo.jpeg" width="100" alt="ORBITT Logo"/>
       </td>
     </tr>
   </table>
+
+  <h1>ORBITT</h1>
+  <p><strong>Offline Smartphone Anti-Theft and Recovery System</strong></p>
+  <p><em>Security that revolves around you.</em></p>
 </div>
+
+---
 
 ORBITT is an Android-based smartphone security project designed to help users respond to potential phone theft through SMS-based commands. It focuses on offline command communication, remote device actions, location retrieval, and emergency support.
 
@@ -115,6 +116,12 @@ The application interface documents the following command formats:
 - **Development Environment:** Android Studio
 - **Platform:** Android
 - **Android Components Referenced:** Broadcast Receivers, Foreground Services, SMS Manager, Location APIs, Contacts Provider, and Device Policy Manager.
+
+## 💻 Implementation Highlights
+
+Explore selected Kotlin implementation excerpts, including the SMS Broadcast Receiver and command-processing logic.
+
+[View Implementation Excerpts →](docs/implementation-excerpts.md)
 
 ## Project Information
 
