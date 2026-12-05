@@ -1,12 +1,8 @@
 
 <div align="center">
-  <table width="100%">
-    <tr>
-      <td align="center" bgcolor="#050505">
-        <img src="assets/orbitt-logo.jpeg" width="100" alt="ORBITT Logo"/>
-      </td>
-    </tr>
-  </table>
+  <p align="center">
+  <img src="assets/orbitt-logo.jpeg" width="100" alt="ORBITT Logo"/>
+</p>
 
   <h1>ORBITT</h1>
   <p><strong>Offline Smartphone Anti-Theft and Recovery System</strong></p>
