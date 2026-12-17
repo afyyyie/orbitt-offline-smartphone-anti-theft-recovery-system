@@ -10,10 +10,6 @@ dependencies {
     testImplementation("junit:junit:4.13.2")
 }
 
-sourceSets {
-    main {
-        kotlin {
-            exclude("**/SmsReceiver.kt")
-        }
-    }
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    exclude("**/SmsReceiver.kt")
 }
