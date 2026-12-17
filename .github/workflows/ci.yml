@@ -1,4 +1,4 @@
-name: ORBITT Kotlin & Architecture Verification
+name: ORBITT Kotlin & Unit Test CI
 
 on:
   push:
@@ -19,7 +19,20 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Verify Kotlin syntax with kotlinc
+      - name: Install Kotlin Compiler & JUnit
         run: |
-          sudo apt-get update && sudo apt-get install -y kotlin
-          kotlinc app/src/main/java/www/com/orbitt/CommandParser.kt -d /tmp/orbitt_classes
+          curl -sL https://github.com -o kotlin.zip
+          unzip -q kotlin.zip -d /tmp/kotlin
+          curl -sL https://maven.org -o /tmp/junit.jar
+          curl -sL https://maven.org -o /tmp/hamcrest.jar
+
+      - name: Compile Kotlin Source & Run JUnit 4 Tests
+        run: |
+          mkdir -p /tmp/classes
+          /tmp/kotlin/kotlinc/bin/kotlinc \
+            -cp /tmp/junit.jar:/tmp/hamcrest.jar \
+            app/src/main/java/www/com/orbitt/CommandParser.kt \
+            app/src/test/java/www/com/orbitt/CommandParserTest.kt \
+            -d /tmp/classes
+          java -cp /tmp/classes:/tmp/kotlin/kotlinc/lib/kotlin-stdlib.jar:/tmp/junit.jar:/tmp/hamcrest.jar \
+            org.junit.runner.JUnitCore www.com.orbitt.CommandParserTest
